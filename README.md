@@ -1,21 +1,21 @@
 # whyverse
 my miiverse clone thought up in a second
-#why-portal
+# why-portal
 the wii u edition
-#why-switch
+# why-switch
 not going to be finished until i have a jailbroken switch
-#why-web
+# why-web
 the web version
-#credits
+# credits
 arian for the random email
 chatgpt for the apache stuff (yes i use apache)
 me for the coding
-#how to install
+# how to install
 im nowhere closed to done
-#did this cost money
+# did this cost money
 yes
-#will there be a 3ds version
+# will there be a 3ds version
 im too lazy so no
-#is anyone going to help me
+# is anyone going to help me
 discord: https://discord.gg/gGhHh6XMv apply for tester
-#whyverse by RT
+# whyverse by RT
