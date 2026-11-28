@@ -18,4 +18,4 @@ yes
 im too lazy so no
 # is anyone going to help me
 discord: https://discord.gg/gGhHh6XMv apply for tester
-# whyverse by RT
+# whyverse by RT / why just why owner
