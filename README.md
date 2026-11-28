@@ -8,8 +8,11 @@ not going to be finished until i have a jailbroken switch
 the web version
 # credits
 arian for the random email i emailed to him + wii u + web ui on his dump
+
 chatgpt for the apache stuff (yes i use apache)
+
 me for the completed ui + a lot of coding
+
 my team for the coding
 # how to install
 im nowhere closed to done
