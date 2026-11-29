@@ -11,7 +11,7 @@ arian for the random email i emailed to him + wii u + web ui on his dump
 
 chatgpt for the apache stuff (yes i use apache)
 
-me for the completed ui + a lot of coding
+me for the completed ui
 
 my team for the coding
 # how to install
